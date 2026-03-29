@@ -1,0 +1,19 @@
+{
+  "assistant_name": "jarvis",
+  "language": "uk-UA",
+  "safe_mode": true,
+  "ai_parser": {
+    "enabled": true,
+    "provider": "groq",
+    "api_key_env": "GROQ_API_KEY",
+    "model": "llama-3.1-8b-instant",
+    "timeout_sec": 7
+  },
+  "apps": {
+    "браузер": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "блокнот": "notepad.exe",
+    "калькулятор": "calc.exe",
+    "термінал": "wt.exe",
+    "vscode": "code"
+  }
+}

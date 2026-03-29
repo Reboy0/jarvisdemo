@@ -1,0 +1,5 @@
+﻿speechrecognition==3.10.4
+pyttsx3==2.98
+pyautogui==0.9.54
+pyperclip==1.9.0
+requests==2.32.3
